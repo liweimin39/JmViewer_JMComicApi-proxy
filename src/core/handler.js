@@ -15,6 +15,7 @@ const API_ROUTES = {
   '/search': { upstream: '/search', params: ['search_query', 'o', 'page'] },
   '/latest': { upstream: '/latest', params: ['page'] },
   '/promote': { upstream: '/promote', params: ['page'] },
+  '/promote_list': { upstream: '/promote_list', params: ['id', 'page'] },
   '/album': { upstream: '/album', params: ['id'] },
   '/chapter': { upstream: '/chapter', params: ['id'] },
   '/forum': { upstream: '/forum', params: ['page', 'mode', 'aid'] },
